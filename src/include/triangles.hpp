@@ -1,21 +1,11 @@
-/* 
-Anda diminta untuk mengimplementasikan class dengan nama Triangle 
-yang didalamnya memuat 3 data dalam class Point2D yang telah diimplementasikan
+#ifndef __TRIANGLES_HPP__
+#define __TRIANGLES_HPP__
 
-Tujuan dari program adalah menentukan apakah suatua Triangle adalah 
-sama kaki, sama sisi, siku-siku, dan sembarang
+#include "point2d.hpp"
 
-Input:
-    vector dari suatu Triangle (dengan banyak sebesar 3*N) --> N = total Triangle
+namespace sim {
 
-Output
-    print setiap line dengan "sama kaki", "sama sisi", "siku-siku", atau "sembarang"
-
-
-Silahkan gunakan teori dan implementasi yang telah diajarkan dikelas
-*/
-
-class Triangle {
+ class Triangle {
     private:
         Point2D _t1, _t2, _t3;
     
@@ -32,4 +22,7 @@ class Triangle {
         Point2D GetT3() const { return _t3; }
     
         void TriangleType(); 
-};
+    };
+}   
+
+#endif
